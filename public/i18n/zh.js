@@ -39,6 +39,8 @@ window.I18N_WORDS = {
   "Get notified": "发售提醒",
   "♡ Add to wishlist": "♡ 添加至愿望单",
   "♥ On your wishlist": "♥ 已在愿望单中",
+  "Wishlist on Steam": "在 Steam 上加入愿望单",
+  "Buy on Steam": "在 Steam 上购买",
   "Follow": "关注",
   "Following": "已关注",
 

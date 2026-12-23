@@ -31,6 +31,12 @@ window.STORE = {
     }
   },
 
+  // Steam store pages. The button says "Wishlist on Steam" until released:true, then "Buy on Steam".
+  // Leave url empty to hide it.
+  steam: {
+    "gltch-runner": { url: "https://store.steampowered.com/app/5861490/Gltch_Runner/", released: false }
+  },
+
   // While nothing is on sale: the email signup. Paste the form "action" URL from your newsletter
   // service's embed code, and the name of its email field ("email" for Buttondown, "EMAIL" for
   // Mailchimp). Add any hidden fields its embed form has, e.g. { "tag": "gltch-runner" }.

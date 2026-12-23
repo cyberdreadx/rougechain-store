@@ -39,6 +39,8 @@ window.I18N_WORDS = {
   "Get notified": "Сообщить мне",
   "♡ Add to wishlist": "♡ В избранное",
   "♥ On your wishlist": "♥ В избранном",
+  "Wishlist on Steam": "В желаемое в Steam",
+  "Buy on Steam": "Купить в Steam",
   "Follow": "Следить",
   "Following": "Вы следите",
 

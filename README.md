@@ -42,6 +42,9 @@ The site has three states, and `store-config.js` picks which one shows:
 | a Stripe link in `checkout` | **Add to cart**, and Continue to payment goes to Stripe |
 | a published itch.io checkout object | **Add to cart**, and Continue on itch.io opens the paid project |
 
+**Steam:** `steam` holds the game's Steam page. The store shows **Wishlist on Steam** links; on
+launch day set `released: true` and they say **Buy on Steam**. An empty `url` hides them.
+
 ## 1. Put it online at store.rougechain.io
 
 store.rougechain.io is on Netlify. Deploy it from this GitHub repository, so the accounts function goes

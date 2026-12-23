@@ -39,6 +39,8 @@ window.I18N_WORDS = {
   "Get notified": "通知を受け取る",
   "♡ Add to wishlist": "♡ ほしいものリストに追加",
   "♥ On your wishlist": "♥ ほしいものリストに追加済み",
+  "Wishlist on Steam": "Steamでウィッシュリストに追加",
+  "Buy on Steam": "Steamで購入",
   "Follow": "フォロー",
   "Following": "フォロー中",
 

@@ -39,6 +39,8 @@ window.I18N_WORDS = {
   "Get notified": "출시 알림 받기",
   "♡ Add to wishlist": "♡ 찜 목록에 추가",
   "♥ On your wishlist": "♥ 찜 목록에 있음",
+  "Wishlist on Steam": "Steam에서 찜하기",
+  "Buy on Steam": "Steam에서 구매",
   "Follow": "팔로우",
   "Following": "팔로우 중",
 
