@@ -458,5 +458,17 @@ window.I18N_WORDS = {
   "Windows x64 · itch.io": "Windows x64 · itch.io",
   "Play GLTCH RUNNER Demo": "畅玩 GLTCH RUNNER 试玩版",
   "Opening story, Kestrel free roam, Team Deathmatch and Domination.": "故事开篇、Kestrel 自由探索、团队死斗与占领模式。",
-  "FREE DEMO · WINDOWS x64": "免费试玩版 · WINDOWS x64"
+  "FREE DEMO · WINDOWS x64": "免费试玩版 · WINDOWS x64",
+  // Arsenal update and public servers
+  "Start with a narrated opening, meet Mara, and settle into apartment life and local free roam. Then play Team Deathmatch and Domination on Helix Yard against bots, over LAN or on the official public servers.": "从有旁白的开场开始，认识 Mara，体验公寓生活并自由探索街区。随后可在 Helix Yard 与机器人对战、通过局域网联机，或在官方公共服务器上体验团队死斗和占领模式。",
+  "Team Deathmatch and Domination on Helix Yard; public 7v7 Moshpit, bots and LAN": "Helix Yard 上的团队死斗与占领模式；7v7 公共 Moshpit、机器人及局域网",
+  "All current arenas and modes; public 7v7 Moshpit and a separate Career playlist": "当前全部竞技场与模式；7v7 公共 Moshpit 及独立的 Career 播放列表",
+  "Demo and Early Access players can play together on Demo-supported maps and modes. When an Early Access server rotates to locked content, Demo players return to the menu with an upgrade option before that content loads. Neon Row, later story content and Career rewards remain exclusive to Early Access. Both editions are in development; content and performance may change.": "试玩版与抢先体验版玩家可在试玩版支持的地图和模式中一起游戏。当抢先体验版服务器轮换到锁定内容时，试玩版玩家会在内容加载前返回菜单，并看到升级选项。Neon Row、后续剧情和 Career 奖励仍为抢先体验版专属。两个版本均在开发中，内容和性能可能发生变化。",
+  "Arsenal update \u00b7 Demo 12 / Early Access 6": "Arsenal 更新 · 试玩版 12 / 抢先体验 6",
+  "Join the public servers": "加入公共服务器",
+  "Update your download, open ONLINE and select an OFFICIAL server. The Demo server stays within Demo content. Early Access Moshpit rotates through the larger lineup; Career has its own playlist. Matches support up to 14 players, with bots filling empty slots.": "更新游戏，打开 ONLINE，然后选择 OFFICIAL 服务器。试玩版服务器仅使用试玩版内容。抢先体验版的 Moshpit 会轮换更多地图和模式；Career 有独立的播放列表。每场对战最多支持 14 名玩家，空位由机器人补齐。",
+  "This update includes map performance fixes, revised weapon sights and reloads, impact vibration controls, improved katana and weapon poses in killcam, and NPC eye tracking and blinking. Early Access also adds automatic glass entrances across Kestrel and Neon Row.": "本次更新包括地图性能修复、武器瞄具与换弹调整、冲击震动控制、击杀回放中武士刀与武器姿势的改进，以及 NPC 的视线追踪和眨眼。抢先体验版还在 Kestrel 和 Neon Row 各处新增了自动玻璃门。",
+  "On Windows, extract the whole download and use Play.cmd, or launch through the itch app. Keep the game files together. This remains an unfinished alpha; performance varies by device and settings.": "在 Windows 上，请解压下载的全部文件并使用 Play.cmd，或通过 itch 应用启动。请将游戏文件放在一起。这仍是尚未完成的 Alpha 版本，性能因设备和设置而异。",
+  "8 arenas and 11 modes, including the Fire Range tutorial, with bots and LAN play; official public 7v7 Moshpit and Career playlists": "8 个竞技场与 11 种模式，包含 Fire Range 教程，支持机器人及局域网对战；官方 7v7 公共 Moshpit 与 Career 播放列表",
+  "Internet and LAN multiplayer": "互联网与 LAN 多人游戏"
 };

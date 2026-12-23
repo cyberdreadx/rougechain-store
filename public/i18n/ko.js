@@ -458,5 +458,17 @@ window.I18N_WORDS = {
   "Windows x64 · itch.io": "Windows x64 · itch.io",
   "Play GLTCH RUNNER Demo": "GLTCH RUNNER 데모 플레이",
   "Opening story, Kestrel free roam, Team Deathmatch and Domination.": "이야기의 시작, Kestrel 자유 탐험, 팀 데스매치와 점령전.",
-  "FREE DEMO · WINDOWS x64": "무료 데모 · WINDOWS x64"
+  "FREE DEMO · WINDOWS x64": "무료 데모 · WINDOWS x64",
+  // Arsenal update and public servers
+  "Start with a narrated opening, meet Mara, and settle into apartment life and local free roam. Then play Team Deathmatch and Domination on Helix Yard against bots, over LAN or on the official public servers.": "내레이션이 있는 도입부에서 Mara를 만나고, 아파트 생활과 지역 자유 탐험을 즐겨 보세요. 이어서 Helix Yard에서 봇을 상대하거나 LAN 또는 공식 공개 서버에 접속해 팀 데스매치와 점령전을 플레이할 수 있어요.",
+  "Team Deathmatch and Domination on Helix Yard; public 7v7 Moshpit, bots and LAN": "Helix Yard의 팀 데스매치와 점령전, 7대7 공개 Moshpit, 봇 및 LAN",
+  "All current arenas and modes; public 7v7 Moshpit and a separate Career playlist": "현재 제공되는 모든 전장과 모드, 7대7 공개 Moshpit과 별도의 Career 플레이리스트",
+  "Demo and Early Access players can play together on Demo-supported maps and modes. When an Early Access server rotates to locked content, Demo players return to the menu with an upgrade option before that content loads. Neon Row, later story content and Career rewards remain exclusive to Early Access. Both editions are in development; content and performance may change.": "체험판과 앞서 해보기 플레이어는 체험판에서 지원하는 맵과 모드에서 함께 플레이할 수 있어요. 앞서 해보기 서버가 잠긴 콘텐츠로 넘어가면, 체험판 플레이어는 콘텐츠가 로드되기 전에 메뉴로 돌아가고 업그레이드 옵션이 표시돼요. Neon Row, 이후 스토리, Career 보상은 계속 앞서 해보기 전용이에요. 두 에디션 모두 개발 중이며 콘텐츠와 성능은 변경될 수 있어요.",
+  "Arsenal update \u00b7 Demo 12 / Early Access 6": "Arsenal 업데이트 · 체험판 12 / 앞서 해보기 6",
+  "Join the public servers": "공개 서버에 참여하세요",
+  "Update your download, open ONLINE and select an OFFICIAL server. The Demo server stays within Demo content. Early Access Moshpit rotates through the larger lineup; Career has its own playlist. Matches support up to 14 players, with bots filling empty slots.": "게임을 업데이트하고 ONLINE을 연 다음 OFFICIAL 서버를 선택하세요. 체험판 서버는 체험판 콘텐츠만 사용해요. 앞서 해보기의 Moshpit은 더 다양한 맵과 모드를 순환하고, Career에는 전용 플레이리스트가 있어요. 한 경기에 최대 14명까지 참여할 수 있으며 빈자리는 봇이 채워요.",
+  "This update includes map performance fixes, revised weapon sights and reloads, impact vibration controls, improved katana and weapon poses in killcam, and NPC eye tracking and blinking. Early Access also adds automatic glass entrances across Kestrel and Neon Row.": "이번 업데이트에는 맵 성능 수정, 무기 조준경과 재장전 개선, 충격 진동 설정, 킬캠의 카타나 및 무기 자세 개선, NPC의 시선 추적과 눈 깜빡임이 포함돼요. 앞서 해보기에는 Kestrel과 Neon Row 곳곳에 자동 유리문도 추가됐어요.",
+  "On Windows, extract the whole download and use Play.cmd, or launch through the itch app. Keep the game files together. This remains an unfinished alpha; performance varies by device and settings.": "Windows에서는 다운로드한 파일을 모두 압축 해제한 뒤 Play.cmd를 사용하거나 itch 앱에서 실행하세요. 게임 파일은 한곳에 함께 보관하세요. 아직 완성되지 않은 알파 버전이며, 성능은 기기와 설정에 따라 달라요.",
+  "8 arenas and 11 modes, including the Fire Range tutorial, with bots and LAN play; official public 7v7 Moshpit and Career playlists": "Fire Range 튜토리얼을 포함한 전장 8개와 모드 11개, 봇 및 LAN 플레이 지원, 공식 공개 7대7 Moshpit 및 Career 플레이리스트",
+  "Internet and LAN multiplayer": "인터넷 및 LAN 멀티플레이어"
 };

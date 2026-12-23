@@ -458,5 +458,17 @@ window.I18N_WORDS = {
   "Windows x64 · itch.io": "Windows x64 · itch.io",
   "Play GLTCH RUNNER Demo": "GLTCH RUNNERの体験版をプレイ",
   "Opening story, Kestrel free roam, Team Deathmatch and Domination.": "物語の導入、Kestrelの自由探索、チームデスマッチ、ドミネーション。",
-  "FREE DEMO · WINDOWS x64": "無料体験版 · WINDOWS x64"
+  "FREE DEMO · WINDOWS x64": "無料体験版 · WINDOWS x64",
+  // Arsenal update and public servers
+  "Start with a narrated opening, meet Mara, and settle into apartment life and local free roam. Then play Team Deathmatch and Domination on Helix Yard against bots, over LAN or on the official public servers.": "ナレーション付きの導入から始まり、Maraと出会い、アパートでの生活や周辺の自由探索を楽しめます。その後はHelix Yardで、ボット戦、LAN、公式パブリックサーバーでチームデスマッチやドミネーションをプレイできます。",
+  "Team Deathmatch and Domination on Helix Yard; public 7v7 Moshpit, bots and LAN": "Helix Yardでのチームデスマッチとドミネーション。7対7のパブリックMoshpit、ボット、LANに対応",
+  "All current arenas and modes; public 7v7 Moshpit and a separate Career playlist": "現在収録されている全アリーナ・モード。7対7のパブリックMoshpitと、独立したCareerプレイリスト",
+  "Demo and Early Access players can play together on Demo-supported maps and modes. When an Early Access server rotates to locked content, Demo players return to the menu with an upgrade option before that content loads. Neon Row, later story content and Career rewards remain exclusive to Early Access. Both editions are in development; content and performance may change.": "体験版と早期アクセス版のプレイヤーは、体験版対応のマップとモードで一緒に遊べます。早期アクセス版のサーバーがロックされたコンテンツに切り替わる際は、読み込み前に体験版プレイヤーはメニューに戻り、アップグレードの案内が表示されます。Neon Row、後半のストーリー、Careerの報酬は引き続き早期アクセス版限定です。両エディションとも開発中のため、内容やパフォーマンスは変更される場合があります。",
+  "Arsenal update \u00b7 Demo 12 / Early Access 6": "Arsenalアップデート · 体験版12 / 早期アクセス6",
+  "Join the public servers": "パブリックサーバーに参加しよう",
+  "Update your download, open ONLINE and select an OFFICIAL server. The Demo server stays within Demo content. Early Access Moshpit rotates through the larger lineup; Career has its own playlist. Matches support up to 14 players, with bots filling empty slots.": "ゲームを更新し、ONLINEを開いてOFFICIALサーバーを選んでください。体験版サーバーは体験版のコンテンツのみを使用します。早期アクセス版のMoshpitはより多くのマップとモードを巡回し、Careerには専用プレイリストがあります。1試合最大14人で、空き枠にはボットが入ります。",
+  "This update includes map performance fixes, revised weapon sights and reloads, impact vibration controls, improved katana and weapon poses in killcam, and NPC eye tracking and blinking. Early Access also adds automatic glass entrances across Kestrel and Neon Row.": "今回のアップデートでは、マップのパフォーマンス改善、武器の照準とリロードの見直し、衝撃時の振動設定、キルカメラでの刀と武器の構えの改善、NPCの視線追従とまばたきが含まれます。早期アクセス版ではさらに、KestrelとNeon Rowの各所にガラスの自動ドアが加わりました。",
+  "On Windows, extract the whole download and use Play.cmd, or launch through the itch app. Keep the game files together. This remains an unfinished alpha; performance varies by device and settings.": "Windowsでは、ダウンロードしたファイルをすべて展開してPlay.cmdを使うか、itchアプリから起動してください。ゲームのファイルは同じ場所にまとめておいてください。未完成のアルファ版であり、パフォーマンスはデバイスや設定によって異なります。",
+  "8 arenas and 11 modes, including the Fire Range tutorial, with bots and LAN play; official public 7v7 Moshpit and Career playlists": "Fire Rangeのチュートリアルを含む8アリーナ・11モード。ボットとLANプレイに対応。公式パブリックの7対7 MoshpitとCareerプレイリスト",
+  "Internet and LAN multiplayer": "インターネット・LANマルチプレイ"
 };
