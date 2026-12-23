@@ -41,6 +41,11 @@
       return { provider: entry.provider, url: url.toString() };
     } catch (e) { return null; }
   }
+  /** The product's Steam page, or "" when it isn't set or isn't a Steam app page. */
+  function steamUrl(id) {
+    var url = S.steam && S.steam[id] && S.steam[id].url;
+    return typeof url === "string" && /^https:\/\/store\.steampowered\.com\/app\/\d+(\/\w*)?\/?$/.test(url) ? url : "";
+  }
   function mode(id) { return checkout(id) ? "buy" : S.signupAction ? "notify" : "preview"; }
   function esc(t) { return String(t).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
 
@@ -274,6 +279,13 @@
       if (mode(id) === "notify") { openNotify(id, e.currentTarget); return; }
       put("rc-cart", id, true); paintCounts(); openCart(e.currentTarget);
     });
+  });
+  document.querySelectorAll("[data-steam]").forEach(function (a) {
+    var id = a.getAttribute("data-steam"), url = steamUrl(id);
+    a.hidden = !url;
+    if (!url) return;
+    a.href = url;
+    a.textContent = t(S.steam[id].released === true ? "Buy on Steam" : "Wishlist on Steam");
   });
   document.querySelectorAll("[data-wish]").forEach(function (b) {
     var id = b.getAttribute("data-wish");
